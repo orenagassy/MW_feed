@@ -1325,30 +1325,6 @@
       <g:transmission>AUTOMATIC</g:transmission>
     </item>
     <item>
-      <g:id>5NPE24AF0KH797897</g:id>
-      <g:title>2019 Hyundai Sonata SE FWD</g:title>
-      <g:description>2019 Hyundai Sonata SE FWD — 157,822 miles — used — Phantom Black</g:description>
-      <g:link>https://majorworld.com/inventory/2019-hyundai-sonata-se-fwd-2-managerspecial/</g:link>
-      <g:link_template>https://majorworld.com/inventory/2019-hyundai-sonata-se-fwd-2-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/29b576a8-9449-4910-b685-80acebcaac24.jpg</g:image_link>
-      <g:price>5887.00 USD</g:price>
-      <g:condition>used</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Hyundai</g:brand>
-      <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
-      <g:identifier_exists>true</g:identifier_exists>
-      <g:included_destination>Vehicle_listing</g:included_destination>
-      <g:store_code>MajorWorldUsed</g:store_code>
-      <g:vin>5NPE24AF0KH797897</g:vin>
-      <g:year>2019</g:year>
-      <g:make>Hyundai</g:make>
-      <g:model>Sonata SE FWD</g:model>
-      <g:mileage>157822 mi</g:mileage>
-      <g:color>Phantom Black</g:color>
-      <g:body_style>SEDAN</g:body_style>
-      <g:transmission>AUTOMATIC</g:transmission>
-    </item>
-    <item>
       <g:id>KNDPCCAC0F7712007</g:id>
       <g:title>2015 Kia Sportage EX AWD</g:title>
       <g:description>2015 Kia Sportage EX AWD — 175,173 miles — used — Signal Red</g:description>
@@ -1378,7 +1354,7 @@
       <g:description>2018 Chevrolet Cruze LS FWD — 109,871 miles — used — Silver Ice Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2018-chevrolet-cruze-ls-fwd-3-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2018-chevrolet-cruze-ls-fwd-3-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/1fc312eb-fbc4-4c27-98b1-56ea6726919c.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/1204e279-9b73-4c12-90b1-3f6db1927562.jpg</g:image_link>
       <g:price>4887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
