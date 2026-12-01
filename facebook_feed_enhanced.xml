@@ -1708,37 +1708,6 @@
   </listing>
   <listing>
     <image>
-      <url>https://lh3.googleusercontent.com/d/1znTa5JMsU-oOL8CkeNxqepyz0NDQ-Vcs=w1600</url>
-    </image>
-    <vehicle_id>5NPE24AF0KH797897</vehicle_id>
-    <title>2019 Hyundai Sonata SE FWD</title>
-    <description>2019 Hyundai Sonata SE FWD — 157,822 miles — used — Phantom Black</description>
-    <url>https://majorworld.com/inventory/2019-hyundai-sonata-se-fwd-2-managerspecial/</url>
-    <price>5887.00 USD</price>
-    <make>Hyundai</make>
-    <model>Sonata SE FWD</model>
-    <year>2019</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>157822</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">43-40 Northern Blvd</component>
-      <component name="city">Long Island City</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SEDAN</body_style>
-    <vin>5NPE24AF0KH797897</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>Phantom Black</exterior_color>
-    <interior_color>Black</interior_color>
-    <stock_number>M79368</stock_number>
-  </listing>
-  <listing>
-    <image>
       <url>https://lh3.googleusercontent.com/d/1AjLnVZXX6q_lj9U-hcNANgI021Hspanu=w1600</url>
     </image>
     <vehicle_id>KNDPCCAC0F7712007</vehicle_id>
