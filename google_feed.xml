@@ -5,12 +5,36 @@
     <link>https://majorworld.com/</link>
     <description>Major World vehicle inventory</description>
     <item>
+      <g:id>4JGFF5KE3SB437606</g:id>
+      <g:title>2025 Mercedes-Benz GLS GLS 450 4MATIC®</g:title>
+      <g:description>2025 Mercedes-Benz GLS GLS 450 4MATIC® — 25,193 miles — used — Polar White</g:description>
+      <g:link>https://majorworld.com/inventory/2025-mercedes-benz-gls-gls-450-4matic-managerspecial/</g:link>
+      <g:link_template>https://majorworld.com/inventory/2025-mercedes-benz-gls-gls-450-4matic-managerspecial/?store={store_code}</g:link_template>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/1a3e682e-00c3-48e7-bc4c-f21836705794.jpg</g:image_link>
+      <g:price>59887.00 USD</g:price>
+      <g:condition>used</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Mercedes-Benz</g:brand>
+      <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
+      <g:identifier_exists>true</g:identifier_exists>
+      <g:included_destination>Vehicle_listing</g:included_destination>
+      <g:store_code>MajorWorldUsed</g:store_code>
+      <g:vin>4JGFF5KE3SB437606</g:vin>
+      <g:year>2025</g:year>
+      <g:make>Mercedes-Benz</g:make>
+      <g:model>GLS GLS 450 4MATIC®</g:model>
+      <g:mileage>25193 mi</g:mileage>
+      <g:color>Polar White</g:color>
+      <g:body_style>SUV</g:body_style>
+      <g:transmission>AUTOMATIC</g:transmission>
+    </item>
+    <item>
       <g:id>WA1EVBF12SD039682</g:id>
       <g:title>2025 Audi Q8 55 Premium Plus quattro</g:title>
       <g:description>2025 Audi Q8 55 Premium Plus quattro — 19,016 miles — used — Blue Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2025-audi-q8-55-premium-plus-quattro-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2025-audi-q8-55-premium-plus-quattro-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/f2fff6dc-a1f0-4743-ab4b-d1c34f434f0e.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/fcac6995-c2fe-4bd0-a89c-fadef28364d3.jpg</g:image_link>
       <g:price>49887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -29,12 +53,36 @@
       <g:transmission>AUTOMATIC</g:transmission>
     </item>
     <item>
+      <g:id>SALEJEEU9R2260645</g:id>
+      <g:title>2024 Land Rover Defender 110 S 4WD</g:title>
+      <g:description>2024 Land Rover Defender 110 S 4WD — 22,864 miles — used — Fuji White</g:description>
+      <g:link>https://majorworld.com/inventory/2024-land-rover-defender-110-s-4wd-managerspecial/</g:link>
+      <g:link_template>https://majorworld.com/inventory/2024-land-rover-defender-110-s-4wd-managerspecial/?store={store_code}</g:link_template>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/18a848f9-e8d2-4899-81ba-7c64d34d3f52.jpg</g:image_link>
+      <g:price>47887.00 USD</g:price>
+      <g:condition>used</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Land Rover</g:brand>
+      <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
+      <g:identifier_exists>true</g:identifier_exists>
+      <g:included_destination>Vehicle_listing</g:included_destination>
+      <g:store_code>MajorWorldUsed</g:store_code>
+      <g:vin>SALEJEEU9R2260645</g:vin>
+      <g:year>2024</g:year>
+      <g:make>Land Rover</g:make>
+      <g:model>Defender 110 S 4WD</g:model>
+      <g:mileage>22864 mi</g:mileage>
+      <g:color>Fuji White</g:color>
+      <g:body_style>SUV</g:body_style>
+      <g:transmission>AUTOMATIC</g:transmission>
+    </item>
+    <item>
       <g:id>5J8YE1H42TL005562</g:id>
       <g:title>2026 Acura MDX Technology Package AWD</g:title>
       <g:description>2026 Acura MDX Technology Package AWD — 29,981 miles — used — Majestic Black Pearl</g:description>
       <g:link>https://majorworld.com/inventory/2026-acura-mdx-technology-package-awd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2026-acura-mdx-technology-package-awd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/abae9c6e-0fb7-4d47-a32b-ff10b647bd09.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/f40095ee-09bb-4cdd-add7-6be1089f5168.jpg</g:image_link>
       <g:price>46887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -53,36 +101,12 @@
       <g:transmission>AUTOMATIC</g:transmission>
     </item>
     <item>
-      <g:id>WA1ACBF76SD002840</g:id>
-      <g:title>2025 Audi Q7 45 Premium quattro</g:title>
-      <g:description>2025 Audi Q7 45 Premium quattro — 2,916 miles — used — Samurai Gray Metallic</g:description>
-      <g:link>https://majorworld.com/inventory/2025-audi-q7-45-premium-quattro-managerspecial/</g:link>
-      <g:link_template>https://majorworld.com/inventory/2025-audi-q7-45-premium-quattro-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/c5462559-b835-41d9-aafd-f92cab1cd85c.jpg</g:image_link>
-      <g:price>44887.00 USD</g:price>
-      <g:condition>used</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Audi</g:brand>
-      <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
-      <g:identifier_exists>true</g:identifier_exists>
-      <g:included_destination>Vehicle_listing</g:included_destination>
-      <g:store_code>MajorWorldUsed</g:store_code>
-      <g:vin>WA1ACBF76SD002840</g:vin>
-      <g:year>2025</g:year>
-      <g:make>Audi</g:make>
-      <g:model>Q7 45 Premium quattro</g:model>
-      <g:mileage>2916 mi</g:mileage>
-      <g:color>Samurai Gray Metallic</g:color>
-      <g:body_style>SUV</g:body_style>
-      <g:transmission>AUTOMATIC</g:transmission>
-    </item>
-    <item>
       <g:id>1FMJK1K88REA43147</g:id>
       <g:title>2024 Ford Expedition Max Limited RWD</g:title>
       <g:description>2024 Ford Expedition Max Limited RWD — 60,816 miles — used — Agate Black Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2024-ford-expedition-max-limited-rwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2024-ford-expedition-max-limited-rwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/d1e4ae4e-9367-4bed-b635-37f1cc70441f.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/ec3de88f-de59-4f62-b8dc-318bfb5c52d6.jpg</g:image_link>
       <g:price>42995.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -101,12 +125,36 @@
       <g:transmission>AUTOMATIC</g:transmission>
     </item>
     <item>
+      <g:id>WA1ACBF76SD002840</g:id>
+      <g:title>2025 Audi Q7 45 Premium quattro</g:title>
+      <g:description>2025 Audi Q7 45 Premium quattro — 2,916 miles — used — Samurai Gray Metallic</g:description>
+      <g:link>https://majorworld.com/inventory/2025-audi-q7-45-premium-quattro-managerspecial/</g:link>
+      <g:link_template>https://majorworld.com/inventory/2025-audi-q7-45-premium-quattro-managerspecial/?store={store_code}</g:link_template>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/ab356d78-d131-4de3-b21d-1b9e795d49a1.jpg</g:image_link>
+      <g:price>42887.00 USD</g:price>
+      <g:condition>used</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Audi</g:brand>
+      <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
+      <g:identifier_exists>true</g:identifier_exists>
+      <g:included_destination>Vehicle_listing</g:included_destination>
+      <g:store_code>MajorWorldUsed</g:store_code>
+      <g:vin>WA1ACBF76SD002840</g:vin>
+      <g:year>2025</g:year>
+      <g:make>Audi</g:make>
+      <g:model>Q7 45 Premium quattro</g:model>
+      <g:mileage>2916 mi</g:mileage>
+      <g:color>Samurai Gray Metallic</g:color>
+      <g:body_style>SUV</g:body_style>
+      <g:transmission>AUTOMATIC</g:transmission>
+    </item>
+    <item>
       <g:id>WAULDAF89NN005323</g:id>
       <g:title>2022 Audi A8 L 55 quattro</g:title>
       <g:description>2022 Audi A8 L 55 quattro — 27,981 miles — used — Mythos Black Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2022-audi-a8-l-55-quattro-2-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2022-audi-a8-l-55-quattro-2-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/7ddd7ab8-38e1-4f3f-a5a7-dc5e412f0d50.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/d15f96b9-3498-4987-8cb2-47333849fe4d.jpg</g:image_link>
       <g:price>42887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -130,8 +178,8 @@
       <g:description>2025 Audi Q7 45 Premium Plus quattro — 23,451 miles — used — Mythos Black Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2025-audi-q7-45-premium-plus-quattro-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2025-audi-q7-45-premium-plus-quattro-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/2142c8b3-5fae-41c5-86ee-47b3db1c5930.jpg</g:image_link>
-      <g:price>41887.00 USD</g:price>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/e809b83f-6d3c-45ee-ab8f-b24c1b0c4068.jpg</g:image_link>
+      <g:price>39887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
       <g:brand>Audi</g:brand>
@@ -154,7 +202,7 @@
       <g:description>2024 Mercedes-Benz GLE GLE 350 4MATIC® — 50,109 miles — used — Black</g:description>
       <g:link>https://majorworld.com/inventory/2024-mercedes-benz-gle-gle-350-4matic-2-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2024-mercedes-benz-gle-gle-350-4matic-2-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/befcf297-58eb-4812-a407-8256f297b60f.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/d74085d2-125a-4d9f-a52c-e294ecd8ac16.jpg</g:image_link>
       <g:price>39887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -178,7 +226,7 @@
       <g:description>2025 Lexus ES 350 FWD — 19,642 miles — used — Moonbeam Beige Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2025-lexus-es-350-fwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2025-lexus-es-350-fwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/c9a3122d-d8c6-4316-b5e6-dfdd00143669.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/b1c5d0ed-5d9d-49a1-95a3-eaecb3e2fb20.jpg</g:image_link>
       <g:price>38887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -202,7 +250,7 @@
       <g:description>2022 GMC Sierra 1500 Limited AT4 4WD — 27,886 miles — used — Satin Steel Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2022-gmc-sierra-1500-limited-at4-4wd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2022-gmc-sierra-1500-limited-at4-4wd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/1fc08e35-af7a-44d4-bc43-e4c500d68aee.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/fe23affe-d96c-4afc-934b-b48dc5f07d5e.jpg</g:image_link>
       <g:price>38887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -226,7 +274,7 @@
       <g:description>2025 Jeep Grand Cherokee Laredo X 4WD — 137 miles — used — Velvet Red Pearlcoat</g:description>
       <g:link>https://majorworld.com/inventory/2025-jeep-grand-cherokee-laredo-x-4wd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2025-jeep-grand-cherokee-laredo-x-4wd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/f058d689-51d6-4bdc-bf5d-f5315758ae5e.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/9a0d2c77-8ffb-4742-92e1-b8a3f66a449b.jpg</g:image_link>
       <g:price>37887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -250,7 +298,7 @@
       <g:description>2025 Acura TLX Technology Package FWD — 3,260 miles — used — Platinum White Pearl</g:description>
       <g:link>https://majorworld.com/inventory/2025-acura-tlx-technology-package-fwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2025-acura-tlx-technology-package-fwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/af2b0ff9-2b42-4ba4-a43e-69301e315669.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/779278f2-c50d-46a1-9f44-72fdd2ae8ecd.jpg</g:image_link>
       <g:price>36887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -274,7 +322,7 @@
       <g:description>2024 Acura MDX 3.5L FWD — 25,750 miles — used — White</g:description>
       <g:link>https://majorworld.com/inventory/2024-acura-mdx-3-5l-fwd-2-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2024-acura-mdx-3-5l-fwd-2-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/8992e904-339d-46b2-a8fb-20fa5162d78a.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/5c7adca0-1fd4-4c8c-85b4-a425cb8ce4d3.jpg</g:image_link>
       <g:price>36887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -298,7 +346,7 @@
       <g:description>2025 Chevrolet Silverado 1500 Custom RWD — 28,753 miles — used — Summit White</g:description>
       <g:link>https://majorworld.com/inventory/2025-chevrolet-silverado-1500-custom-rwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2025-chevrolet-silverado-1500-custom-rwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/1aa3cf9c-8cb8-4f54-8705-5244865fc6a3.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/d5f11aed-b709-402c-a721-530ca2a50a62.jpg</g:image_link>
       <g:price>33887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -322,7 +370,7 @@
       <g:description>2023 Acura MDX Technology AWD — 38,970 miles — used — Majestic Black Pearl</g:description>
       <g:link>https://majorworld.com/inventory/2023-acura-mdx-technology-awd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2023-acura-mdx-technology-awd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/83efaa7e-986b-4a4f-bb67-5b09b339a8e0.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/3643a65c-fd30-4fe4-a501-c8b745b96285.jpg</g:image_link>
       <g:price>32887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -346,7 +394,7 @@
       <g:description>2023 Mercedes-Benz EQS 450 4MATIC® — 49,852 miles — used — Silver</g:description>
       <g:link>https://majorworld.com/inventory/2023-mercedes-benz-eqs-450-4matic-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2023-mercedes-benz-eqs-450-4matic-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/a535da0e-328e-4372-b74a-509dd1acbe83.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/a85a595c-fd58-434b-bd41-1bc2d18d0116.jpg</g:image_link>
       <g:price>30887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -370,7 +418,7 @@
       <g:description>2023 GMC Sierra 1500 Pro 4WD — 58,036 miles — used — Summit White</g:description>
       <g:link>https://majorworld.com/inventory/2023-gmc-sierra-1500-pro-4wd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2023-gmc-sierra-1500-pro-4wd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/8fafa814-959f-4680-b4a7-0e03395982fb.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/f74b2394-6830-4e0e-a7ed-ebad4f2a8f4e.jpg</g:image_link>
       <g:price>29887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -394,7 +442,7 @@
       <g:description>2022 Mercedes-Benz GLE GLE 350 RWD — 35,189 miles — used — Black</g:description>
       <g:link>https://majorworld.com/inventory/2022-mercedes-benz-gle-gle-350-rwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2022-mercedes-benz-gle-gle-350-rwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/6cabc143-8e0c-4566-8a60-93181c9a41d7.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/ad7f6948-6c22-4462-aeff-d767268ed358.jpg</g:image_link>
       <g:price>27887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -418,7 +466,7 @@
       <g:description>2026 Toyota Camry LE FWD — 10,419 miles — used — Underground</g:description>
       <g:link>https://majorworld.com/inventory/2026-toyota-camry-le-fwd-4-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2026-toyota-camry-le-fwd-4-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/de3f88c6-97bc-4e4b-96a6-a46f7b7ad080.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/fcbfbabe-a59f-4267-ad54-47d0d11fd5a5.jpg</g:image_link>
       <g:price>26887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -442,7 +490,7 @@
       <g:description>2023 Audi A6 45 Premium Plus quattro — 38,004 miles — used — Glacier White Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2023-audi-a6-45-premium-plus-quattro-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2023-audi-a6-45-premium-plus-quattro-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/047a2ed9-267e-4b24-8cfe-63334f01fd7b.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/ede8995e-a286-4a87-b8ce-0f4c618980ad.jpg</g:image_link>
       <g:price>26887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -466,7 +514,7 @@
       <g:description>2026 Toyota Corolla LE FWD — 8,176 miles — used — Classic Silver Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2026-toyota-corolla-le-fwd-3-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2026-toyota-corolla-le-fwd-3-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/aa20f9e4-55fa-420e-abf3-d4b6af27a548.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/c7ebe446-1114-45d5-961d-a60722f3ade9.jpg</g:image_link>
       <g:price>24888.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -490,7 +538,7 @@
       <g:description>2024 Ford Edge SEL AWD — 21,047 miles — used — Agate Black Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2024-ford-edge-sel-awd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2024-ford-edge-sel-awd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/93eed0a0-dc26-49c7-b3d9-a560f02959d5.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/bad7177f-5468-4e96-a9b4-819a1bb97f0c.jpg</g:image_link>
       <g:price>24887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -514,7 +562,7 @@
       <g:description>2022 Ford Explorer XLT 4WD — 38,786 miles — used — Iconic Silver Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2022-ford-explorer-xlt-4wd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2022-ford-explorer-xlt-4wd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/1b63ad73-5af9-455d-a3ec-af505458fc4b.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/eec09d3f-4568-4529-9fd7-7c7802ea8970.jpg</g:image_link>
       <g:price>24887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -538,7 +586,7 @@
       <g:description>2024 Chevrolet Silverado 1500 Custom — 45,158 miles — used — Black</g:description>
       <g:link>https://majorworld.com/inventory/2024-chevrolet-silverado-1500-custom-rwd-2-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2024-chevrolet-silverado-1500-custom-rwd-2-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/ba4682f3-d2b5-49ab-98c7-6faf26ca2119.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/f40344e0-0760-4fef-a6c8-42c27892f3b7.jpg</g:image_link>
       <g:price>24887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -562,7 +610,7 @@
       <g:description>2024 Chevrolet Blazer EV LT AWD — 18,950 miles — used — Black</g:description>
       <g:link>https://majorworld.com/inventory/2024-chevrolet-blazer-ev-lt-awd-2-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2024-chevrolet-blazer-ev-lt-awd-2-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/896fadfe-3df8-4677-8b39-86ae485e0ed2.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/8030adc8-bae5-4ef1-b1e6-8a001c8628e4.jpg</g:image_link>
       <g:price>23887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -586,7 +634,7 @@
       <g:description>2025 Volkswagen Jetta 1.5T Sport FWD — 18,396 miles — used — Platinum Gray Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2025-volkswagen-jetta-1-5t-sport-fwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2025-volkswagen-jetta-1-5t-sport-fwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/a712071d-5363-40e9-b98a-f789183d3c63.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/5e3a897b-96fc-4455-bd88-ecf036326427.jpg</g:image_link>
       <g:price>23609.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -610,7 +658,7 @@
       <g:description>2024 Jeep Grand Cherokee Laredo — 54,573 miles — used — Diamond Black Crystal Pearlcoat</g:description>
       <g:link>https://majorworld.com/inventory/2024-jeep-grand-cherokee-laredo-rwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2024-jeep-grand-cherokee-laredo-rwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/6e9eaed3-0ba2-4a56-8f0d-0deca2ecde7f.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/b84d1aaf-db02-4cf0-9db7-16f0e505a03a.jpg</g:image_link>
       <g:price>22887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -634,7 +682,7 @@
       <g:description>2022 Buick Enclave Essence FWD — 41,511 miles — used — Sage Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2022-buick-enclave-essence-fwd-2-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2022-buick-enclave-essence-fwd-2-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/067efb90-320e-4f6e-843e-88be7a8ff84b.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/f2f3af4f-c8ce-4f39-adc2-f559a086b1bb.jpg</g:image_link>
       <g:price>21887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -658,7 +706,7 @@
       <g:description>2023 Jeep Wrangler Willys 4xe 4WD — 64,425 miles — used — Black Clearcoat</g:description>
       <g:link>https://majorworld.com/inventory/2023-jeep-wrangler-4wd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2023-jeep-wrangler-4wd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/b6b4a097-336f-4987-9ba5-71c446c7abef.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/b6cad4b3-3d30-4172-b549-8c3d98ab24f3.jpg</g:image_link>
       <g:price>20887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -682,7 +730,7 @@
       <g:description>2023 Chevrolet Traverse LT FWD — 69,244 miles — used — Silver Sage Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2023-chevrolet-traverse-lt-fwd-2-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2023-chevrolet-traverse-lt-fwd-2-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/bc29ce16-15d8-44b7-8b2e-3a111f3beaa9.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/fde7a83a-c11c-405c-9c71-891906ea26a2.jpg</g:image_link>
       <g:price>20887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -706,7 +754,7 @@
       <g:description>2025 Nissan Rogue SV FWD — 22,936 miles — used — Gun Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2025-nissan-rogue-sv-fwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2025-nissan-rogue-sv-fwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/4c487b2c-9db5-4a91-91c8-fdc2f48e7f90.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/7e505012-6499-4523-aa3c-0e8c64384aa9.jpg</g:image_link>
       <g:price>19887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -730,7 +778,7 @@
       <g:description>2023 Nissan Rogue S FWD — 26,422 miles — used — Super Black</g:description>
       <g:link>https://majorworld.com/inventory/2023-nissan-rogue-s-fwd-2-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2023-nissan-rogue-s-fwd-2-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/6af38548-8322-4ff5-a260-e30caaec06a2.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/fc0a35eb-5e7f-4474-a47f-d161e2542b14.jpg</g:image_link>
       <g:price>19887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -754,7 +802,7 @@
       <g:description>2025 Chevrolet Trax 2RS FWD — 22,363 miles — used — Sterling Gray Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2025-chevrolet-trax-2rs-fwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2025-chevrolet-trax-2rs-fwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/32a7858f-1689-4c26-b0b2-4c374632d6a1.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/e0137c52-5fba-4a59-92ab-371c55c216f8.jpg</g:image_link>
       <g:price>18887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -778,7 +826,7 @@
       <g:description>2021 Toyota RAV4 LE AWD — 27,574 miles — used — Pearl</g:description>
       <g:link>https://majorworld.com/inventory/2021-toyota-rav4-le-awd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2021-toyota-rav4-le-awd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/6ca4e2fc-82a1-45d4-9e8f-553b465c7f7f.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/47a754f0-c1e6-4203-8cc9-78d2820ff6dc.jpg</g:image_link>
       <g:price>18887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -802,7 +850,7 @@
       <g:description>2022 Honda Accord Hybrid EX-L FWD — 73,376 miles — used — Crystal Black Pearl</g:description>
       <g:link>https://majorworld.com/inventory/2022-honda-accord-hybrid-ex-l-fwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2022-honda-accord-hybrid-ex-l-fwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/9c4a96bc-c715-44ad-9272-84b3b300ec72.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/3c9baeba-a3bc-41a4-ae56-5b6653f76da5.jpg</g:image_link>
       <g:price>18887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -826,7 +874,7 @@
       <g:description>2024 Chevrolet Malibu RS FWD — 29,732 miles — used — Sterling Gray Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2024-chevrolet-malibu-rs-fwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2024-chevrolet-malibu-rs-fwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/5f954e15-d1c3-4205-b5c0-dccc45fe4c94.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/dcd498c6-fa15-45b0-8410-fab691167eee.jpg</g:image_link>
       <g:price>17887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -850,7 +898,7 @@
       <g:description>2019 Honda Accord EX-L FWD — 36,666 miles — used — Black</g:description>
       <g:link>https://majorworld.com/inventory/2019-honda-accord-ex-l-fwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2019-honda-accord-ex-l-fwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/07b02cf1-718b-4648-ab97-5186d84584b0.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/dc9789c3-b59a-498c-9ba2-2ea697c81e22.jpg</g:image_link>
       <g:price>17887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -874,7 +922,7 @@
       <g:description>2025 Hyundai Elantra SEL Convenience FWD — 13,556 miles — used — Fluid Metal</g:description>
       <g:link>https://majorworld.com/inventory/2025-hyundai-elantra-sel-convenience-fwd-7-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2025-hyundai-elantra-sel-convenience-fwd-7-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/694f7fd7-f0ca-42bd-ab53-cfd3b9ed40af.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/20b934d7-b3da-4a5e-804d-91519f982fee.jpg</g:image_link>
       <g:price>16887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -898,7 +946,7 @@
       <g:description>2024 Buick Encore GX Sport Touring AWD — 51,744 miles — used — Cinnabar Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2024-buick-encore-gx-sport-touring-awd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2024-buick-encore-gx-sport-touring-awd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/3068bfa0-3a91-447f-ba8f-c2055b634eda.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/827c6817-fe33-41fb-9e24-a9d2a38f44ac.jpg</g:image_link>
       <g:price>16887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -922,7 +970,7 @@
       <g:description>2025 Kia K4 LXS FWD — 35,861 miles — used — Deep Sea Blue</g:description>
       <g:link>https://majorworld.com/inventory/2025-kia-k4-lxs-fwd-2-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2025-kia-k4-lxs-fwd-2-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/50d90051-e0b8-4380-990e-5f26ee76b9a7.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/fd2fad06-d0d9-422d-969f-3035f89fab12.jpg</g:image_link>
       <g:price>15887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -946,7 +994,7 @@
       <g:description>2021 Honda Civic LX FWD — 7,803 miles — used — White</g:description>
       <g:link>https://majorworld.com/inventory/2021-honda-civic-lx-fwd-2-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2021-honda-civic-lx-fwd-2-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/26baf70c-8ee0-4422-9da6-4207e7e5ac5f.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/bf379a67-a8ed-4079-acc3-ced898b7318c.jpg</g:image_link>
       <g:price>14887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -970,7 +1018,7 @@
       <g:description>2025 Nissan Versa 1.6 SV FWD — 26,774 miles — used — Super Black Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2025-nissan-versa-1-6-sv-fwd-6-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2025-nissan-versa-1-6-sv-fwd-6-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/65f2e9ca-b6a4-4a16-962a-b6ff730d1ad6.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/6bec5e4c-b900-4c65-a4bf-6d6a8b4882d7.jpg</g:image_link>
       <g:price>14887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -994,7 +1042,7 @@
       <g:description>2015 Chrysler 200 Limited FWD — 126,857 miles — used — Velvet Red Pearlcoat</g:description>
       <g:link>https://majorworld.com/inventory/2015-chrysler-200-limited-fwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2015-chrysler-200-limited-fwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/ed4da315-77f2-4f97-8fde-6af9d6c35ef5.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/73dea1c8-5a03-4f51-9526-00a3a8fadf61.jpg</g:image_link>
       <g:price>13995.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1018,7 +1066,7 @@
       <g:description>2023 Chevrolet Malibu LT FWD — 15,791 miles — used — Mosaic Black Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2023-chevrolet-malibu-lt-fwd-2-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2023-chevrolet-malibu-lt-fwd-2-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/020fdc81-8a9b-423b-8b45-f0c62cf965ae.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/099410f0-7601-49cf-86ae-7f9941edd41f.jpg</g:image_link>
       <g:price>12887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1042,7 +1090,7 @@
       <g:description>2022 Volkswagen Taos 1.5T SE AWD — 69,337 miles — used — Pyrite Silver Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2022-volkswagen-taos-1-5t-se-awd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2022-volkswagen-taos-1-5t-se-awd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/0ddb2280-0b19-4927-8eca-364a46c7f05c.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/29ccb08c-d698-4669-84f3-955777f855aa.jpg</g:image_link>
       <g:price>12887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1066,7 +1114,7 @@
       <g:description>2019 Ram 1500 Classic Express 4WD — 129,761 miles — used — Bright White Clearcoat</g:description>
       <g:link>https://majorworld.com/inventory/2019-ram-1500-classic-express-4wd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2019-ram-1500-classic-express-4wd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/5405ff46-73cd-4e40-9ef5-aae59d65986b.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/277df5dd-1573-45e4-a69e-e72248245a54.jpg</g:image_link>
       <g:price>12887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1090,7 +1138,7 @@
       <g:description>2019 Honda Civic LX FWD — 61,264 miles — used — White</g:description>
       <g:link>https://majorworld.com/inventory/2019-honda-civic-lx-fwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2019-honda-civic-lx-fwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/c59dbc11-47b2-411e-8837-7c2202d38a97.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/8166fd88-c402-40d6-9008-6565a5366c51.jpg</g:image_link>
       <g:price>11887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1114,7 +1162,7 @@
       <g:description>2023 Chevrolet Malibu LS FWD — 111,082 miles — used — Mosaic Black Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2023-chevrolet-malibu-ls-fwd-3-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2023-chevrolet-malibu-ls-fwd-3-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/76e8694d-6ea1-4935-8e3e-46a70670df3f.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/f287e74a-fd98-4545-a6c4-eb50f802b314.jpg</g:image_link>
       <g:price>11887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1135,10 +1183,10 @@
     <item>
       <g:id>KL77LGE22RC036936</g:id>
       <g:title>2024 Chevrolet Trax 1RS FWD</g:title>
-      <g:description>2024 Chevrolet Trax 1RS FWD — 137,940 miles — used — Sterling Gray Metallic</g:description>
+      <g:description>2024 Chevrolet Trax 1RS FWD — 137,957 miles — used — Sterling Gray Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2024-chevrolet-trax-1rs-fwd-2-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2024-chevrolet-trax-1rs-fwd-2-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/3e4c9ff6-7107-41da-bfa1-b380b426de96.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/e2fda452-1c1c-487b-9805-9d7c5757a16c.jpg</g:image_link>
       <g:price>11887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1151,7 +1199,7 @@
       <g:year>2024</g:year>
       <g:make>Chevrolet</g:make>
       <g:model>Trax 1RS FWD</g:model>
-      <g:mileage>137940 mi</g:mileage>
+      <g:mileage>137957 mi</g:mileage>
       <g:color>Sterling Gray Metallic</g:color>
       <g:body_style>CROSSOVER</g:body_style>
       <g:transmission>AUTOMATIC</g:transmission>
@@ -1162,7 +1210,7 @@
       <g:description>2017 Nissan Maxima 3.5 SV FWD — 100,651 miles — used — Pearl White</g:description>
       <g:link>https://majorworld.com/inventory/2017-nissan-maxima-3-5-sv-fwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2017-nissan-maxima-3-5-sv-fwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/b09c2ca6-2ee5-437c-ba12-0b53416952b0.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/b81d1d42-05a7-4119-92a5-4d9a94ab89f1.jpg</g:image_link>
       <g:price>10887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1186,7 +1234,7 @@
       <g:description>2020 Nissan Altima 2.5 S FWD — 57,383 miles — used — Super Black Clearcoat</g:description>
       <g:link>https://majorworld.com/inventory/2020-nissan-altima-2-5-s-fwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2020-nissan-altima-2-5-s-fwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/5a85fc35-0895-4ed2-8832-950a07614618.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/f1d9cdd4-cda2-4d5c-bf04-2db68c989dd3.jpg</g:image_link>
       <g:price>9887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1210,7 +1258,7 @@
       <g:description>2015 Honda CR-V EX AWD — 95,742 miles — used — Mr</g:description>
       <g:link>https://majorworld.com/inventory/2015-honda-cr-v-ex-awd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2015-honda-cr-v-ex-awd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/26c7f523-751a-47bd-a1bb-6227c3b9db3c.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/8fe944b5-f5ba-4ba1-b0d0-76ffed37937c.jpg</g:image_link>
       <g:price>9887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1234,7 +1282,7 @@
       <g:description>2019 Nissan Sentra SV FWD — 34,323 miles — used — Fresh Powder</g:description>
       <g:link>https://majorworld.com/inventory/2019-nissan-sentra-sv-fwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2019-nissan-sentra-sv-fwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/91bcf239-2862-4eb7-a7f1-a9108eb463f6.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/879fa7ab-99a6-43bc-b1dc-dd28ca3e4307.jpg</g:image_link>
       <g:price>7887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1258,7 +1306,7 @@
       <g:description>2014 Chevrolet Malibu LS FWD — 108,214 miles — used — Black Granite Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2014-chevrolet-malibu-ls-fwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2014-chevrolet-malibu-ls-fwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/a3ae4ab8-8336-48f4-8f05-f6ae1908045e.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/6afb3fc7-7849-4f9f-b3ec-2762463fb8ab.jpg</g:image_link>
       <g:price>7887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1282,7 +1330,7 @@
       <g:description>2016 Jeep Compass Sport FWD — 67,536 miles — used — Granite Crystal Metallic Clearcoat</g:description>
       <g:link>https://majorworld.com/inventory/2016-jeep-compass-sport-fwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2016-jeep-compass-sport-fwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/10886faf-ddc5-43b7-9e1b-5cd205d93706.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/0a8b351b-f01f-4027-9b7a-b870544d9979.jpg</g:image_link>
       <g:price>6887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1306,7 +1354,7 @@
       <g:description>2014 Hyundai Elantra GT Base FWD — 79,965 miles — used — Geranium Red</g:description>
       <g:link>https://majorworld.com/inventory/2014-hyundai-elantra-gt-base-fwd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2014-hyundai-elantra-gt-base-fwd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/aa45d86a-a722-450a-8fc7-1c317a28d2bc.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/1508205d-45d1-4dee-8c01-fd60d54cdc7b.jpg</g:image_link>
       <g:price>5887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1330,7 +1378,7 @@
       <g:description>2015 Kia Sportage EX AWD — 175,173 miles — used — Signal Red</g:description>
       <g:link>https://majorworld.com/inventory/2015-kia-sportage-ex-awd-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2015-kia-sportage-ex-awd-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/27436b6c-6ed1-4c74-8749-46216de45249.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/ff3ca22f-6125-4f1c-8b8e-1c5e7872a183.jpg</g:image_link>
       <g:price>5887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
@@ -1354,7 +1402,7 @@
       <g:description>2018 Chevrolet Cruze LS FWD — 109,871 miles — used — Silver Ice Metallic</g:description>
       <g:link>https://majorworld.com/inventory/2018-chevrolet-cruze-ls-fwd-3-managerspecial/</g:link>
       <g:link_template>https://majorworld.com/inventory/2018-chevrolet-cruze-ls-fwd-3-managerspecial/?store={store_code}</g:link_template>
-      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/1204e279-9b73-4c12-90b1-3f6db1927562.jpg</g:image_link>
+      <g:image_link>https://assets.cai-media-management.com/resize/1024x768/common-vehicle-media/d2be6a70-e9b0-4a9e-81ea-45e8b21dd60e.jpg</g:image_link>
       <g:price>4887.00 USD</g:price>
       <g:condition>used</g:condition>
       <g:availability>in_stock</g:availability>
