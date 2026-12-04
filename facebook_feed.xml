@@ -96,6 +96,37 @@
   </listing>
   <listing>
     <image>
+      <url>https://assets.cai-media-management.com/resize/640x640/common-vehicle-media/398b32a7-6e61-4763-ab5b-f75800d50e76.jpg</url>
+    </image>
+    <vehicle_id>4JGFF5KE1PA987352</vehicle_id>
+    <title>2023 Mercedes-Benz GLS GLS 450 4MATIC®</title>
+    <description>2023 Mercedes-Benz GLS GLS 450 4MATIC® — 39,878 miles — used — Polar White</description>
+    <url>https://majorworld.com/inventory/2023-mercedes-benz-gls-gls-450-4matic-2-managerspecial/</url>
+    <price>47887.00 USD</price>
+    <make>Mercedes-Benz</make>
+    <model>GLS GLS 450 4MATIC®</model>
+    <year>2023</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <mileage>
+      <unit>MI</unit>
+      <value>39878</value>
+    </mileage>
+    <address format="simple">
+      <component name="addr1">43-40 Northern Blvd</component>
+      <component name="city">Long Island City</component>
+      <component name="region">NY</component>
+      <component name="postal_code">11101</component>
+      <component name="country">United States</component>
+    </address>
+    <body_style>SUV</body_style>
+    <vin>4JGFF5KE1PA987352</vin>
+    <transmission>AUTOMATIC</transmission>
+    <exterior_color>Polar White</exterior_color>
+    <interior_color>Black</interior_color>
+    <stock_number>M75660</stock_number>
+  </listing>
+  <listing>
+    <image>
       <url>https://assets.cai-media-management.com/resize/640x640/common-vehicle-media/f40095ee-09bb-4cdd-add7-6be1089f5168.jpg</url>
     </image>
     <vehicle_id>5J8YE1H42TL005562</vehicle_id>
@@ -124,6 +155,37 @@
     <exterior_color>Majestic Black Pearl</exterior_color>
     <interior_color>Ebony</interior_color>
     <stock_number>M78903</stock_number>
+  </listing>
+  <listing>
+    <image>
+      <url>https://assets.cai-media-management.com/resize/640x640/common-vehicle-media/5186cfeb-52d1-40a1-b2eb-0432821f4c1a.jpg</url>
+    </image>
+    <vehicle_id>4JGFF5KE0PA947117</vehicle_id>
+    <title>2023 Mercedes-Benz GLS GLS 450 4MATIC®</title>
+    <description>2023 Mercedes-Benz GLS GLS 450 4MATIC® — 51,205 miles — used — Black</description>
+    <url>https://majorworld.com/inventory/2023-mercedes-benz-gls-gls-450-4matic-managerspecial/</url>
+    <price>44887.00 USD</price>
+    <make>Mercedes-Benz</make>
+    <model>GLS GLS 450 4MATIC®</model>
+    <year>2023</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <mileage>
+      <unit>MI</unit>
+      <value>51205</value>
+    </mileage>
+    <address format="simple">
+      <component name="addr1">43-40 Northern Blvd</component>
+      <component name="city">Long Island City</component>
+      <component name="region">NY</component>
+      <component name="postal_code">11101</component>
+      <component name="country">United States</component>
+    </address>
+    <body_style>SUV</body_style>
+    <vin>4JGFF5KE0PA947117</vin>
+    <transmission>AUTOMATIC</transmission>
+    <exterior_color>Black</exterior_color>
+    <interior_color>Espresso Brown/Black</interior_color>
+    <stock_number>M75708</stock_number>
   </listing>
   <listing>
     <image>
@@ -623,37 +685,6 @@
   </listing>
   <listing>
     <image>
-      <url>https://assets.cai-media-management.com/resize/640x640/common-vehicle-media/ede8995e-a286-4a87-b8ce-0f4c618980ad.jpg</url>
-    </image>
-    <vehicle_id>WAUE3BF23PN066666</vehicle_id>
-    <title>2023 Audi A6 45 Premium Plus quattro</title>
-    <description>2023 Audi A6 45 Premium Plus quattro — 38,004 miles — used — Glacier White Metallic</description>
-    <url>https://majorworld.com/inventory/2023-audi-a6-45-premium-plus-quattro-managerspecial/</url>
-    <price>26887.00 USD</price>
-    <make>Audi</make>
-    <model>A6 45 Premium Plus quattro</model>
-    <year>2023</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>38004</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">43-40 Northern Blvd</component>
-      <component name="city">Long Island City</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SEDAN</body_style>
-    <vin>WAUE3BF23PN066666</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>Glacier White Metallic</exterior_color>
-    <interior_color>Okapi Brown</interior_color>
-    <stock_number>M79164</stock_number>
-  </listing>
-  <listing>
-    <image>
       <url>https://assets.cai-media-management.com/resize/640x640/common-vehicle-media/c7ebe446-1114-45d5-961d-a60722f3ade9.jpg</url>
     </image>
     <vehicle_id>5YFB4MDE0TP387699</vehicle_id>
@@ -1116,6 +1147,37 @@
     <exterior_color>Crystal Black Pearl</exterior_color>
     <interior_color>Black</interior_color>
     <stock_number>M75167</stock_number>
+  </listing>
+  <listing>
+    <image>
+      <url>https://assets.cai-media-management.com/resize/640x640/common-vehicle-media/f3fbbf22-b456-469c-8ef2-b94812e6f0d4.jpg</url>
+    </image>
+    <vehicle_id>1GCUWDED1KZ104465</vehicle_id>
+    <title>2019 Chevrolet Silverado 1500 RST RWD</title>
+    <description>2019 Chevrolet Silverado 1500 RST RWD — 136,635 miles — used — Summit White</description>
+    <url>https://majorworld.com/inventory/2019-chevrolet-silverado-1500-rst-rwd-managerspecial/</url>
+    <price>18887.00 USD</price>
+    <make>Chevrolet</make>
+    <model>Silverado 1500 RST RWD</model>
+    <year>2019</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <mileage>
+      <unit>MI</unit>
+      <value>136635</value>
+    </mileage>
+    <address format="simple">
+      <component name="addr1">43-40 Northern Blvd</component>
+      <component name="city">Long Island City</component>
+      <component name="region">NY</component>
+      <component name="postal_code">11101</component>
+      <component name="country">United States</component>
+    </address>
+    <body_style>PICKUP</body_style>
+    <vin>1GCUWDED1KZ104465</vin>
+    <transmission>AUTOMATIC</transmission>
+    <exterior_color>Summit White</exterior_color>
+    <interior_color>Jet Black</interior_color>
+    <stock_number>M78931</stock_number>
   </listing>
   <listing>
     <image>
