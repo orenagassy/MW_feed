@@ -432,7 +432,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/14f603e17443c4df5a2d71bcf29ecae0.png</url>
+      <url>https://vehicle-images.carscommerce.inc/47e9-11001568/1C4PJXDG7VW551008/4b85fbbfb0b3e77fc59e993b465b3810.jpg</url>
     </image>
     <vehicle_id>1C4PJXDG7VW551008</vehicle_id>
     <title>2027 Jeep Wrangler Sport S</title>
@@ -1653,7 +1653,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/54e0512654f5562af47aecf3744dcf7f.png</url>
+      <url>https://vehicle-images.carscommerce.inc/486e-11001568/1C4RJHAR2VC555375/7c9e9b42e73b73c9bded68803aa07b7e.jpg</url>
     </image>
     <vehicle_id>1C4RJHAR2VC555375</vehicle_id>
     <title>2027 Jeep Grand Cherokee Laredo</title>
@@ -1719,7 +1719,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/a99f-11001568/1C4RJHAR3VC555367/09e212348858dab385a409b4d6d90538.jpg</url>
+      <url>https://vehicle-images.carscommerce.inc/ec32-11001568/1C4RJHAR3VC555367/8313a31836c66d641fcadd9eacea9c1e.jpg</url>
     </image>
     <vehicle_id>1C4RJHAR3VC555367</vehicle_id>
     <title>2027 Jeep Grand Cherokee Laredo</title>
@@ -1746,12 +1746,13 @@
     <transmission>AUTOMATIC</transmission>
     <exterior_color>Bright White Clear-Coat Paint</exterior_color>
     <interior_color>Black</interior_color>
-    <fuel_type>Gasoline</fuel_type>
+    <stock_number>27C187</stock_number>
+    <fuel_type>Gasoline Fuel</fuel_type>
     <drivetrain>4x4</drivetrain>
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/a99f-11001568/1C4RJHAR3VC555370/09e212348858dab385a409b4d6d90538.jpg</url>
+      <url>https://vehicle-images.carscommerce.inc/5c31-11001568/1C4RJHAR3VC555370/2a956d04bc6b853b280a66215a8d818a.jpg</url>
     </image>
     <vehicle_id>1C4RJHAR3VC555370</vehicle_id>
     <title>2027 Jeep Grand Cherokee Laredo</title>
@@ -1778,12 +1779,13 @@
     <transmission>AUTOMATIC</transmission>
     <exterior_color>Bright White Clear-Coat Paint</exterior_color>
     <interior_color>Black</interior_color>
-    <fuel_type>Gasoline</fuel_type>
+    <stock_number>27C180</stock_number>
+    <fuel_type>Gasoline Fuel</fuel_type>
     <drivetrain>4x4</drivetrain>
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/30b0-11001568/1C4RJHAR4VC555376/4d0e6d810e9dd08653b8dfc3d0ec55d8.jpg</url>
+      <url>https://vehicle-images.carscommerce.inc/59b1-11001568/1C4RJHAR4VC555376/d32ec845346f39b51eb5bc88cece7906.jpg</url>
     </image>
     <vehicle_id>1C4RJHAR4VC555376</vehicle_id>
     <title>2027 Jeep Grand Cherokee Laredo</title>
@@ -1810,7 +1812,8 @@
     <transmission>AUTOMATIC</transmission>
     <exterior_color>High-Gloss Black Paint</exterior_color>
     <interior_color>Black</interior_color>
-    <fuel_type>Gasoline</fuel_type>
+    <stock_number>27C182</stock_number>
+    <fuel_type>Gasoline Fuel</fuel_type>
     <drivetrain>4x4</drivetrain>
   </listing>
   <listing>
@@ -1848,7 +1851,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/70f95b939ff65ffa4d292c428c2f429e.png</url>
+      <url>https://vehicle-images.carscommerce.inc/1db8-11001568/1C4RJHAR5VC555368/f0b7df44f1074983ca92d6ed060c30c5.jpg</url>
     </image>
     <vehicle_id>1C4RJHAR5VC555368</vehicle_id>
     <title>2027 Jeep Grand Cherokee Laredo</title>
@@ -1881,7 +1884,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/70f95b939ff65ffa4d292c428c2f429e.png</url>
+      <url>https://vehicle-images.carscommerce.inc/a0e2-11001568/1C4RJHAR5VC555371/1a2db860399a621b1978c2d863f5f105.jpg</url>
     </image>
     <vehicle_id>1C4RJHAR5VC555371</vehicle_id>
     <title>2027 Jeep Grand Cherokee Laredo</title>
@@ -1914,7 +1917,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/7590-11001568/1C4RJHAR6TC280090/f3dcadc6c172be5d687c106655a39984.jpg</url>
+      <url>https://vehicle-images.carscommerce.inc/18c6-11001568/1C4RJHAR6TC280090/f0543e712928f2de200f69997cb40bf4.jpg</url>
     </image>
     <vehicle_id>1C4RJHAR6TC280090</vehicle_id>
     <title>2026 Jeep Grand Cherokee Laredo</title>
@@ -1942,12 +1945,12 @@
     <exterior_color>Baltic Gray Metallic Clear-Coat Exterior Paint</exterior_color>
     <interior_color>Black Interior Color</interior_color>
     <stock_number>26C331</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
+    <fuel_type>Gasoline</fuel_type>
     <drivetrain>4x4</drivetrain>
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/0c5309a1c5aff53ce7734ca85a60d38c.png</url>
+      <url>https://vehicle-images.carscommerce.inc/1c10-11001568/1C4RJHAR6VC555377/918c7ed6071e5c2ba5c94765b61012f4.jpg</url>
     </image>
     <vehicle_id>1C4RJHAR6VC555377</vehicle_id>
     <title>2027 Jeep Grand Cherokee Laredo</title>
@@ -2078,7 +2081,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://media.chromedata.com/MediaGallery/media/MjkzOTU4Xk1lZGlhIEdhbGxlcnk/nMMHINi_CvilrEXbAU6LoCzLvbRQVcYcaUdRagV0h1r12sHqAucSZqXirPM-ZrmVRWx_2R3DfI6iCnVLph7WoukNJEABhHwx60olWOLUqlOmH7Xf1BuOY--3MFG4WpZMcsrm2gk1uT8Juv4wTxFKesG_MF6Ng_QRt-jNCLyOuAFTBEpXlCLFTg/cc_2027JES052077251_01_640_PX8.png</url>
+      <url>https://vehicle-images.carscommerce.inc/1b58-11001568/1C4RJHAR7VC555372/458f01a2d5ddce706924f22b8cf795b7.jpg</url>
     </image>
     <vehicle_id>1C4RJHAR7VC555372</vehicle_id>
     <title>2027 Jeep Grand Cherokee Laredo</title>
@@ -2111,7 +2114,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/0c5309a1c5aff53ce7734ca85a60d38c.png</url>
+      <url>https://vehicle-images.carscommerce.inc/2ea9-11001568/1C4RJHAR8VC555378/217123becbdb60a200613483e0b9aa71.jpg</url>
     </image>
     <vehicle_id>1C4RJHAR8VC555378</vehicle_id>
     <title>2027 Jeep Grand Cherokee Laredo</title>
@@ -2177,7 +2180,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/54e0512654f5562af47aecf3744dcf7f.png</url>
+      <url>https://vehicle-images.carscommerce.inc/ce27-11001568/1C4RJHAR9VC555373/05a0656269d8a98077d7096fc8ed02c3.jpg</url>
     </image>
     <vehicle_id>1C4RJHAR9VC555373</vehicle_id>
     <title>2027 Jeep Grand Cherokee Laredo</title>
@@ -2210,7 +2213,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/70f95b939ff65ffa4d292c428c2f429e.png</url>
+      <url>https://vehicle-images.carscommerce.inc/fd4e-11001568/1C4RJHARXVC554863/6977630218021ecbd1c15a2964fb0b5d.jpg</url>
     </image>
     <vehicle_id>1C4RJHARXVC554863</vehicle_id>
     <title>2027 Jeep Grand Cherokee Laredo</title>
@@ -2308,7 +2311,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://media.chromedata.com/MediaGallery/media/MjkzOTU4Xk1lZGlhIEdhbGxlcnk/nMMHINi_CvilrEXbAU6LoCzLvbRQVcYcaUdRagV0h1qJcRd1oAeKhUgEea3SotK724IZU-AaqbeoVoProDPkrXzj0NpoHjyvJ0xhMjOoPvKnyzq4D-1y2gu1LAyv1xuJ6IJv4D6waZ7m9aVrSt_90KG_BLrXjFKNK2tYCpq6qHOsl2wT395tMw/cc_2027JES052077247_01_640_PW7.png</url>
+      <url>https://vehicle-images.carscommerce.inc/11ef-11001568/1C4RJHBR0VC554658/6de7d8383ac586f3a3776b8ca505d4c6.jpg</url>
     </image>
     <vehicle_id>1C4RJHBR0VC554658</vehicle_id>
     <title>2027 Jeep Grand Cherokee Limited</title>
@@ -2506,7 +2509,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/144a-11001568/1C4RJHBR1V8160640/a3c0d9add5360559f2f1d54859602706.jpg</url>
+      <url>https://vehicle-images.carscommerce.inc/2be4-11001568/1C4RJHBR1V8160640/c1bcd45ab9be7558f3ced2d511d6c2dd.jpg</url>
     </image>
     <vehicle_id>1C4RJHBR1V8160640</vehicle_id>
     <title>2027 Jeep Grand Cherokee Limited</title>
@@ -2533,7 +2536,8 @@
     <transmission>AUTOMATIC</transmission>
     <exterior_color>Steel Blue Paint</exterior_color>
     <interior_color>Black</interior_color>
-    <fuel_type>Gasoline</fuel_type>
+    <stock_number>27C181</stock_number>
+    <fuel_type>Gasoline Fuel</fuel_type>
     <drivetrain>4x4</drivetrain>
   </listing>
   <listing>
@@ -2736,7 +2740,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/70f95b939ff65ffa4d292c428c2f429e.png</url>
+      <url>https://vehicle-images.carscommerce.inc/ac33-11001568/1C4RJHBR2V8153261/d9ef34e337797dafbc8429060e5fb3e3.jpg</url>
     </image>
     <vehicle_id>1C4RJHBR2V8153261</vehicle_id>
     <title>2027 Jeep Grand Cherokee Limited</title>
@@ -3000,7 +3004,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/144a-11001568/1C4RJHBR3V8160641/a3c0d9add5360559f2f1d54859602706.jpg</url>
+      <url>https://vehicle-images.carscommerce.inc/58ab-11001568/1C4RJHBR3V8160641/b2ce660f900a84f5e913389f3124429a.jpg</url>
     </image>
     <vehicle_id>1C4RJHBR3V8160641</vehicle_id>
     <title>2027 Jeep Grand Cherokee Limited</title>
@@ -3027,7 +3031,8 @@
     <transmission>AUTOMATIC</transmission>
     <exterior_color>Steel Blue Paint</exterior_color>
     <interior_color>Black</interior_color>
-    <fuel_type>Gasoline</fuel_type>
+    <stock_number>27C183</stock_number>
+    <fuel_type>Gasoline Fuel</fuel_type>
     <drivetrain>4x4</drivetrain>
   </listing>
   <listing>
@@ -3395,7 +3400,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://media.chromedata.com/MediaGallery/media/MjkzOTU4Xk1lZGlhIEdhbGxlcnk/nMMHINi_CvilrEXbAU6LoCzLvbRQVcYcaUdRagV0h1r_55A_do7ZSf7dc_YYyO9TJ4OvBrn7A2AR7piQWTJRq16aZCOfY7UUzqxQRoQ0sv6Ozs637ozguKCSA_uepynDl4MMMt7rzZjT6Fb7VFNANkA3WhrmEYEZGm5U8IrUQ3e0cGmXgNw27g/cc_2027JES052077250_01_640_PPS.png</url>
+      <url>https://vehicle-images.carscommerce.inc/ca9b-11001568/1C4RJHBR5V8160639/e1f64574e9e918bae2a4e019aeb557ce.jpg</url>
     </image>
     <vehicle_id>1C4RJHBR5V8160639</vehicle_id>
     <title>2027 Jeep Grand Cherokee Limited</title>
@@ -3692,7 +3697,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/54e0512654f5562af47aecf3744dcf7f.png</url>
+      <url>https://vehicle-images.carscommerce.inc/4f47-11001568/1C4RJHBR6VC556706/a56e6d476e7cd1d1cc9d60b5591f2272.jpg</url>
     </image>
     <vehicle_id>1C4RJHBR6VC556706</vehicle_id>
     <title>2027 Jeep Grand Cherokee Limited</title>
@@ -3725,7 +3730,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/0c5309a1c5aff53ce7734ca85a60d38c.png</url>
+      <url>https://vehicle-images.carscommerce.inc/4ac2-11001568/1C4RJHBR6VC561758/50d2d680e249baf908ddf0a8f70f2be7.jpg</url>
     </image>
     <vehicle_id>1C4RJHBR6VC561758</vehicle_id>
     <title>2027 Jeep Grand Cherokee Limited</title>
@@ -4187,7 +4192,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/70f95b939ff65ffa4d292c428c2f429e.png</url>
+      <url>https://vehicle-images.carscommerce.inc/300e-11001568/1C4RJHBR9VC554660/b3e412059a6aa13ef818e452975537cb.jpg</url>
     </image>
     <vehicle_id>1C4RJHBR9VC554660</vehicle_id>
     <title>2027 Jeep Grand Cherokee Limited</title>
@@ -4418,7 +4423,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/0c5309a1c5aff53ce7734ca85a60d38c.png</url>
+      <url>https://vehicle-images.carscommerce.inc/ef60-11001568/1C4RJHBRXVC556708/33dec5ab2e71def7bb286be0b4df501e.jpg</url>
     </image>
     <vehicle_id>1C4RJHBRXVC556708</vehicle_id>
     <title>2027 Jeep Grand Cherokee Limited</title>
@@ -4549,7 +4554,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://media.chromedata.com/MediaGallery/media/MjkzOTU4Xk1lZGlhIEdhbGxlcnk/nMMHINi_Cvj6GN4sBkjykHLaYsVUB_7eQWdOZCH__ketke3C_jf97Devn41oExi551t5LFmYW7ZXJb6ZWWgVUzDKGTkhq--swxr6Bn3fldlnKQIbgyQjZB6dxb-t6NuH1CqTHEgr53lSDTYLySl-2ceWRCOzJBni3y2-ICDApilNlbRSgVgDpQ/cc_2027JES242073699_01_640_PX8.png</url>
+      <url>https://vehicle-images.carscommerce.inc/15ca-11001568/1C4RJKBR1V8160635/c8a82ca0152f0fe72d009fd29649af9f.jpg</url>
     </image>
     <vehicle_id>1C4RJKBR1V8160635</vehicle_id>
     <title>2027 Jeep Grand Cherokee L Limited</title>
@@ -4582,7 +4587,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/858366c2637a70ee4237e37d43b153be.png</url>
+      <url>https://vehicle-images.carscommerce.inc/407b-11001568/1C4RJKBR2V8160630/48945c823a903182b22b0d668836eda2.jpg</url>
     </image>
     <vehicle_id>1C4RJKBR2V8160630</vehicle_id>
     <title>2027 Jeep Grand Cherokee L Limited</title>
@@ -4610,661 +4615,6 @@
     <exterior_color>Bright White Clear-Coat Paint</exterior_color>
     <interior_color>Black</interior_color>
     <stock_number>27C162</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/5d77e1d0662c9341c33c14736707ae22.png</url>
-    </image>
-    <vehicle_id>1C4RJKBR3V8160636</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — High-Gloss Black Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr3v8160636/</url>
-    <price>52393.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR3V8160636</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>High-Gloss Black Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <stock_number>27C160</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/5d77e1d0662c9341c33c14736707ae22.png</url>
-    </image>
-    <vehicle_id>1C4RJKBR3V8171099</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — High-Gloss Black Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr3v8171099/</url>
-    <price>54958.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR3V8171099</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>High-Gloss Black Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <stock_number>27C166</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/8e7d-11001568/1C4RJKBR4V8153260/ec525b130fca7fd90b62270aa3a4bcc7.jpg</url>
-    </image>
-    <vehicle_id>1C4RJKBR4V8153260</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — High-Gloss Black Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr4v8153260/</url>
-    <price>54958.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR4V8153260</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>High-Gloss Black Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <fuel_type>Gasoline</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/a1da-11001568/1C4RJKBR4V8160631/cbdab5248c18bd9ad341c52222ce2341.jpg</url>
-    </image>
-    <vehicle_id>1C4RJKBR4V8160631</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — Bright White Clear-Coat Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr4v8160631/</url>
-    <price>51883.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR4V8160631</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>Bright White Clear-Coat Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <fuel_type>Gasoline</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://media.chromedata.com/MediaGallery/media/MjkzOTU4Xk1lZGlhIEdhbGxlcnk/nMMHINi_Cvj6GN4sBkjykHLaYsVUB_7eQWdOZCH__kfaqDn7iJMFWBS5O49765L8CbTuXKWAAAMmI-6Bl3zahZd-CHlUltk9yMwH6iuILzEgEmDEAypt5oBrnbTXzx3-U34Rw_P23iVdYFuZ4eQdTY3Rc3NgxEm6hx3X1CtemnVZXooAAsOreg/cc_2027JES242073696_01_640_PW7.png</url>
-    </image>
-    <vehicle_id>1C4RJKBR5V8160623</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — Bright White Clear-Coat Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr5v8160623/</url>
-    <price>54292.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR5V8160623</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>Bright White Clear-Coat Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <stock_number>27C156</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://media.chromedata.com/MediaGallery/media/MjkzOTU4Xk1lZGlhIEdhbGxlcnk/nMMHINi_Cvj6GN4sBkjykHLaYsVUB_7eQWdOZCH__kfr8ARHW2jz-zuivX2rdKbV2UrYFeqVUAQ7ootGayvDjL37zja9swXFzURHkivRxR_U8L0w4kgeqJDHdaUvZO3QCSGtAI6tvVxd0Ds4R_5k92WDFTj92njBhQYw6yoE-6YeEBWpmsjwMQ/cc_2027JES242073692_01_640_PPS.png</url>
-    </image>
-    <vehicle_id>1C4RJKBR5V8160637</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — Steel Blue Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr5v8160637/</url>
-    <price>51883.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR5V8160637</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>Steel Blue Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <stock_number>27C161</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/a492-11001568/1C4RJKBR6T8613399/4992011f78871a6bcfad8f72b16ff351.jpg</url>
-    </image>
-    <vehicle_id>1C4RJKBR6T8613399</vehicle_id>
-    <title>2026 Jeep Grand Cherokee L Limited</title>
-    <description>2026 Jeep Grand Cherokee L — 0 miles — new — Bright White Clear-Coat Exterior Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2026-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr6t8613399/</url>
-    <price>52118.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2026</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR6T8613399</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>Bright White Clear-Coat Exterior Paint</exterior_color>
-    <interior_color>Black Interior Color</interior_color>
-    <stock_number>26C510</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://media.chromedata.com/MediaGallery/media/MjkzOTU4Xk1lZGlhIEdhbGxlcnk/nMMHINi_Cvj6GN4sBkjykHLaYsVUB_7eQWdOZCH__kfaqDn7iJMFWBS5O49765L8CbTuXKWAAAMmI-6Bl3zahZd-CHlUltk9yMwH6iuILzEgEmDEAypt5oBrnbTXzx3-U34Rw_P23iVdYFuZ4eQdTY3Rc3NgxEm6hx3X1CtemnVZXooAAsOreg/cc_2027JES242073696_01_640_PW7.png</url>
-    </image>
-    <vehicle_id>1C4RJKBR6V8153258</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — Bright White Clear-Coat Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr6v8153258/</url>
-    <price>54448.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR6V8153258</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>Bright White Clear-Coat Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <stock_number>27C169</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://media.chromedata.com/MediaGallery/media/MjkzOTU4Xk1lZGlhIEdhbGxlcnk/nMMHINi_Cvj6GN4sBkjykHLaYsVUB_7eQWdOZCH__kfaqDn7iJMFWBS5O49765L8CbTuXKWAAAMmI-6Bl3zahZd-CHlUltk9yMwH6iuILzEgEmDEAypt5oBrnbTXzx3-U34Rw_P23iVdYFuZ4eQdTY3Rc3NgxEm6hx3X1CtemnVZXooAAsOreg/cc_2027JES242073696_01_640_PW7.png</url>
-    </image>
-    <vehicle_id>1C4RJKBR6V8160629</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — Bright White Clear-Coat Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr6v8160629/</url>
-    <price>51883.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR6V8160629</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>Bright White Clear-Coat Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <stock_number>27C163</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/a1da-11001568/1C4RJKBR6V8160632/cbdab5248c18bd9ad341c52222ce2341.jpg</url>
-    </image>
-    <vehicle_id>1C4RJKBR6V8160632</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — Bright White Clear-Coat Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr6v8160632/</url>
-    <price>51883.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR6V8160632</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>Bright White Clear-Coat Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <fuel_type>Gasoline</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://media.chromedata.com/MediaGallery/media/MjkzOTU4Xk1lZGlhIEdhbGxlcnk/nMMHINi_Cvj6GN4sBkjykHLaYsVUB_7eQWdOZCH__kf96H_VO-fRDOS0NZhDmQwZTuo3ykVer2BTuP5PYHPwxcfBwmKIWe_hpG576SevToEw__kVMCCEE5iK_buxg2dZX6zPgIIHApox7Jk8UdQlb62spjBg5trH483RinHT8z2i1qIbisObjw/cc_2027JES242073698_01_640_PDN.png</url>
-    </image>
-    <vehicle_id>1C4RJKBR6V8162073</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — Sting-Gray Clear-Coat Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr6v8162073/</url>
-    <price>57474.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR6V8162073</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>Sting-Gray Clear-Coat Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <stock_number>27C157</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://media.chromedata.com/MediaGallery/media/MjkzOTU4Xk1lZGlhIEdhbGxlcnk/nMMHINi_Cvj6GN4sBkjykHLaYsVUB_7eQWdOZCH__kf96H_VO-fRDOS0NZhDmQwZTuo3ykVer2BTuP5PYHPwxcfBwmKIWe_hpG576SevToEw__kVMCCEE5iK_buxg2dZX6zPgIIHApox7Jk8UdQlb62spjBg5trH483RinHT8z2i1qIbisObjw/cc_2027JES242073698_01_640_PDN.png</url>
-    </image>
-    <vehicle_id>1C4RJKBR6V8171100</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — Sting-Gray Clear-Coat Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr6v8171100/</url>
-    <price>54958.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR6V8171100</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>Sting-Gray Clear-Coat Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <stock_number>27C164</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/9564-11001568/1C4RJKBR7V8160624/96548af1dd9ceebd3d92a8ba23b7234c.jpg</url>
-    </image>
-    <vehicle_id>1C4RJKBR7V8160624</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — Bright White Clear-Coat Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr7v8160624/</url>
-    <price>53292.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR7V8160624</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>Bright White Clear-Coat Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <stock_number>27C022</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/f6c0-11001568/1C4RJKBR7V8160638/b302cb2604fc5e4813387b5b01167ff4.jpg</url>
-    </image>
-    <vehicle_id>1C4RJKBR7V8160638</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — Sting-Gray Clear-Coat Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr7v8160638/</url>
-    <price>52393.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR7V8160638</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>Sting-Gray Clear-Coat Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <fuel_type>Gasoline</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/8822-11001568/1C4RJKBR8V8150636/0a244e2ba4aeab3cbf0bc833fca8d1c4.jpg</url>
-    </image>
-    <vehicle_id>1C4RJKBR8V8150636</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — Bright White Clear-Coat Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr8v8150636/</url>
-    <price>50875.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR8V8150636</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>Bright White Clear-Coat Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <stock_number>27C021</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/ce69-11001568/1C4RJKBR8V8153259/f62af6094f4108ab99d3265220829065.jpg</url>
-    </image>
-    <vehicle_id>1C4RJKBR8V8153259</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — Copper Shino Metallic Clear-Coat Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr8v8153259/</url>
-    <price>54801.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR8V8153259</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>Copper Shino Metallic Clear-Coat Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <stock_number>27C027</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/8e12-11001568/1C4RJKBR8V8160633/48f418275279fe915dd0b34852a83d5b.jpg</url>
-    </image>
-    <vehicle_id>1C4RJKBR8V8160633</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — High-Gloss Black Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr8v8160633/</url>
-    <price>52393.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR8V8160633</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>High-Gloss Black Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <fuel_type>Gasoline</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/2033-11001568/1C4RJKBR8V8162074/dc6157104e5c47d26ac0fd9d961504bf.jpg</url>
-    </image>
-    <vehicle_id>1C4RJKBR8V8162074</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — High-Gloss Black Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr8v8162074/</url>
-    <price>57474.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR8V8162074</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>High-Gloss Black Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <stock_number>27C031</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/c0f1-11001568/1C4RJKBR9V8160625/f782f7a80b0ee22cec5e3f0b7bfc5bf1.jpg</url>
-    </image>
-    <vehicle_id>1C4RJKBR9V8160625</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — High-Gloss Black Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbr9v8160625/</url>
-    <price>54801.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBR9V8160625</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>High-Gloss Black Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <stock_number>27C128</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
-    <drivetrain>4x4</drivetrain>
-  </listing>
-  <listing>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/5d77e1d0662c9341c33c14736707ae22.png</url>
-    </image>
-    <vehicle_id>1C4RJKBRXV8150637</vehicle_id>
-    <title>2027 Jeep Grand Cherokee L Limited</title>
-    <description>2027 Jeep Grand Cherokee L — 0 miles — new — High-Gloss Black Paint</description>
-    <url>https://www.majorworldchryslerdodgejeepram.com/inventory/new-2027-jeep-grand-cherokee-l-limited-4x4-sport-utility-1c4rjkbrxv8150637/</url>
-    <price>51385.00 USD</price>
-    <make>Jeep</make>
-    <model>Grand Cherokee L</model>
-    <year>2027</year>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>0</value>
-    </mileage>
-    <address format="simple">
-      <component name="addr1">50-30 Northern Blvd</component>
-      <component name="city">Queens</component>
-      <component name="region">NY</component>
-      <component name="postal_code">11101</component>
-      <component name="country">United States</component>
-    </address>
-    <body_style>SUV</body_style>
-    <vin>1C4RJKBRXV8150637</vin>
-    <transmission>AUTOMATIC</transmission>
-    <exterior_color>High-Gloss Black Paint</exterior_color>
-    <interior_color>Black</interior_color>
-    <stock_number>27C151</stock_number>
     <fuel_type>Gasoline Fuel</fuel_type>
     <drivetrain>4x4</drivetrain>
   </listing>
@@ -5566,7 +4916,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/5470-11001568/1C4RJXFG8VW553145/b2c9e03fcb81f82e7f835c0647eacc59.jpg</url>
+      <url>https://vehicle-images.carscommerce.inc/3898-11001568/1C4RJXFG8VW553145/3d292447a3af774b796c84a505fff8d9.jpg</url>
     </image>
     <vehicle_id>1C4RJXFG8VW553145</vehicle_id>
     <title>2027 Jeep Wrangler Rubicon</title>
@@ -5594,7 +4944,7 @@
     <exterior_color>Black Clear-Coat Paint</exterior_color>
     <interior_color>Black</interior_color>
     <stock_number>27C025</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
+    <fuel_type>Gasoline</fuel_type>
     <drivetrain>4x4</drivetrain>
   </listing>
   <listing>
@@ -5763,7 +5113,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://media.chromedata.com/MediaGallery/media/MjkzOTU4Xk1lZGlhIEdhbGxlcnk/aX2sdtQElSamiaQMN8RCbOOfBCcio1a5oFm0KoXU3rQhc0frL-NAKOo2E10umjX3pZdkCZnSQEeI7xXEtsx32wz1Gh0KN9ue5uvYYNM7TTcFMJg4qXttdIX3f0wKHxVcLLbp0q9Je_-MhaN3e8sz2ozbelOqU51E3K3O1cgjLRReai_8egLhRQ/cc_2027DOS012120945_01_640_PW7.png</url>
+      <url>https://vehicle-images.carscommerce.inc/dd2e-11001568/1C4SDJCT0VC553732/7d3073ec47962780ad101f2bffc8e3f7.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT0VC553732</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -5796,7 +5146,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/8aa36d49ddfc4228011fe89a453d42f3.png</url>
+      <url>https://vehicle-images.carscommerce.inc/ad14-11001568/1C4SDJCT0VC553746/11c5c20ac652a482ebf5036d9608074a.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT0VC553746</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -5829,7 +5179,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/8aa36d49ddfc4228011fe89a453d42f3.png</url>
+      <url>https://vehicle-images.carscommerce.inc/b7db-11001568/1C4SDJCT1VC553724/0b2fc7a1803552961a2e0a23c11adb11.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT1VC553724</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -6027,7 +5377,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/c380-11001568/1C4SDJCT2VC553733/a70ed29c9e00c60cdf916ba7f5bb3200.jpg</url>
+      <url>https://vehicle-images.carscommerce.inc/949e-11001568/1C4SDJCT2VC553733/6b450d0fff0b0415783b0fa1eda9cfaa.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT2VC553733</vehicle_id>
     <title>2027 Dodge Durango GT PREMIUM</title>
@@ -6054,7 +5404,8 @@
     <transmission>AUTOMATIC</transmission>
     <exterior_color>White Knuckle Clear-Coat Exterior Paint</exterior_color>
     <interior_color>Black Interior Color</interior_color>
-    <fuel_type>Gasoline</fuel_type>
+    <stock_number>27C179</stock_number>
+    <fuel_type>Gasoline Fuel</fuel_type>
     <drivetrain>AWD</drivetrain>
   </listing>
   <listing>
@@ -6092,7 +5443,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/8b0d-11001568/1C4SDJCT2VC553750/0b0130754ad94ea89d7af9c678ef4429.jpg</url>
+      <url>https://vehicle-images.carscommerce.inc/2387-11001568/1C4SDJCT2VC553750/9fef6d81afd008dc4dc20fe812d4ad32.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT2VC553750</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -6120,7 +5471,7 @@
     <exterior_color>Night Moves Paint</exterior_color>
     <interior_color>Black</interior_color>
     <stock_number>27C117</stock_number>
-    <fuel_type>Gasoline Fuel</fuel_type>
+    <fuel_type>Gasoline</fuel_type>
     <drivetrain>AWD</drivetrain>
   </listing>
   <listing>
@@ -6224,7 +5575,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/dafac2b5a4ad67aa5dd58966dfc15bfb.png</url>
+      <url>https://vehicle-images.carscommerce.inc/9c37-11001568/1C4SDJCT3VC567107/8ac29144cf35c3fc23528b928c6834ea.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT3VC567107</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -6356,7 +5707,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://media.chromedata.com/MediaGallery/media/MjkzOTU4Xk1lZGlhIEdhbGxlcnk/aX2sdtQElSZ9AlScYgsv5_6DkzM-3ASDGX0YLFPPthXfhn5n-wSeCWhU8YNfUONoK8I1A2vmeWvPTOgK87Ky3SzQcA2dKbBpcCA1oqOYOYLZhv7MCbOE5XRp60MITUzwZpBFL6kpvTmSkYz3ItXVARa43hGuQemSVlSJCDa8Q5koga0eD4QOdQ/cc_2027DOS012120967_02_640_PDN.png</url>
+      <url>https://vehicle-images.carscommerce.inc/c77b-11001568/1C4SDJCT4VC553717/5286e5b85fca581c60f53fc2601b91f0.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT4VC553717</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -6389,7 +5740,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/17832056e9ce58fba4d3306d840f929a.png</url>
+      <url>https://vehicle-images.carscommerce.inc/1cb4-11001568/1C4SDJCT4VC553720/dcd729ab575d77c904866f8285f863dd.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT4VC553720</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -6455,7 +5806,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/dafac2b5a4ad67aa5dd58966dfc15bfb.png</url>
+      <url>https://vehicle-images.carscommerce.inc/3fd9-11001568/1C4SDJCT4VC553748/888b6751568ccaea1401caa9ca02f337.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT4VC553748</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -6554,7 +5905,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://media.chromedata.com/MediaGallery/media/MjkzOTU4Xk1lZGlhIEdhbGxlcnk/aX2sdtQElSZ9AlScYgsv5_6DkzM-3ASDGX0YLFPPthXfhn5n-wSeCWhU8YNfUONoK8I1A2vmeWvPTOgK87Ky3SzQcA2dKbBpcCA1oqOYOYLZhv7MCbOE5XRp60MITUzwZpBFL6kpvTmSkYz3ItXVARa43hGuQemSVlSJCDa8Q5koga0eD4QOdQ/cc_2027DOS012120967_02_640_PDN.png</url>
+      <url>https://vehicle-images.carscommerce.inc/85de-11001568/1C4SDJCT5VC553726/8539022ccb0c34415f3ef24e58d7e786.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT5VC553726</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -6685,7 +6036,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/cdf629b70ad0c5a607621b355896708f.png</url>
+      <url>https://vehicle-images.carscommerce.inc/d325-11001568/1C4SDJCT6VC553718/94274fb7dc2f4772fc3f3e92d7dafa97.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT6VC553718</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -6718,7 +6069,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://media.chromedata.com/MediaGallery/media/MjkzOTU4Xk1lZGlhIEdhbGxlcnk/aX2sdtQElSamiaQMN8RCbOOfBCcio1a5oFm0KoXU3rQhc0frL-NAKLlmwot3Z2PXwvgzTEtoWTHLH0EUw8bKbVWgoCazAhKGqHcbUfEpqQ5F6yM-TxcO1LTSekG8whVdbAytrlFVLqHPuPoK0x3CjHAPjf64hcyisfbIQylYv1DnWBv81q3b1Q/cc_2027DOS012120947_01_640_PX8.png</url>
+      <url>https://vehicle-images.carscommerce.inc/4ae8-11001568/1C4SDJCT6VC553721/5780e83f251890be92d4e6b2ded52b54.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT6VC553721</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -6751,7 +6102,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/dafac2b5a4ad67aa5dd58966dfc15bfb.png</url>
+      <url>https://vehicle-images.carscommerce.inc/c44c-11001568/1C4SDJCT6VC553735/7f3c68dbbd77cb0932d50cd2e0cfe3d7.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT6VC553735</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -6916,7 +6267,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/cdf629b70ad0c5a607621b355896708f.png</url>
+      <url>https://vehicle-images.carscommerce.inc/31f3-11001568/1C4SDJCT7VC553727/aa46b36c4ec2498076a74e2ae5e7a2de.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT7VC553727</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -6949,7 +6300,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/23653aa9065f6e422f9aa19ed84ed13a.png</url>
+      <url>https://vehicle-images.carscommerce.inc/6e9b-11001568/1C4SDJCT7VC553730/88a02e0cd0593917fc9816149aa8ce62.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT7VC553730</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -7048,7 +6399,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/9d6e-11001568/1C4SDJCT8VC553719/445e67d1777bf4c48693073ad7e179b8.jpg</url>
+      <url>https://vehicle-images.carscommerce.inc/fecf-11001568/1C4SDJCT8VC553719/f172ff94cdcbb77e9d936dbbe5afbe66.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT8VC553719</vehicle_id>
     <title>2027 Dodge Durango GT PREMIUM</title>
@@ -7075,12 +6426,13 @@
     <transmission>AUTOMATIC</transmission>
     <exterior_color>Night Moves Paint</exterior_color>
     <interior_color>Black / Ebony Red</interior_color>
-    <fuel_type>Gasoline</fuel_type>
+    <stock_number>27C186</stock_number>
+    <fuel_type>Gasoline Fuel</fuel_type>
     <drivetrain>AWD</drivetrain>
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/23653aa9065f6e422f9aa19ed84ed13a.png</url>
+      <url>https://vehicle-images.carscommerce.inc/ba13-11001568/1C4SDJCT8VC553722/afc7f49ee6676a6a9afc47243639fb0e.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT8VC553722</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -7178,7 +6530,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/a9796680d00278a661ba115a78b2d7d8.png</url>
+      <url>https://vehicle-images.carscommerce.inc/2eed-11001568/1C4SDJCT8VC567202/696e48a0cf6e2b992b49b8d48f8aa977.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT8VC567202</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -7310,7 +6662,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/f78e-11001568/1C4SDJCT9VC553728/3aa194205fbb5466578e92fbb928a686.jpg</url>
+      <url>https://vehicle-images.carscommerce.inc/6b6d-11001568/1C4SDJCT9VC553728/2f3f976bb33ee04f0ae1af925ba84baf.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT9VC553728</vehicle_id>
     <title>2027 Dodge Durango GT PREMIUM</title>
@@ -7337,12 +6689,13 @@
     <transmission>AUTOMATIC</transmission>
     <exterior_color>Night Moves Paint</exterior_color>
     <interior_color>Black</interior_color>
-    <fuel_type>Gasoline</fuel_type>
+    <stock_number>27C185</stock_number>
+    <fuel_type>Gasoline Fuel</fuel_type>
     <drivetrain>AWD</drivetrain>
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/7e4dee1df7aaa431db5b4a6d38df5087.png</url>
+      <url>https://vehicle-images.carscommerce.inc/8274-11001568/1C4SDJCT9VC553731/ba4a07e6d5de0af075c6155b2cc6b21e.jpg</url>
     </image>
     <vehicle_id>1C4SDJCT9VC553731</vehicle_id>
     <title>2027 Dodge Durango GT</title>
@@ -7771,7 +7124,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/596e-11001568/1C6SRFJT5VN566781/bf04f4294ab2b6c4e07913f64131dfd3.jpg</url>
+      <url>https://vehicle-images.carscommerce.inc/1b74-11001568/1C6SRFJT5VN566781/4399067a9d49ef9b27ca5eb2250df0bc.jpg</url>
     </image>
     <vehicle_id>1C6SRFJT5VN566781</vehicle_id>
     <title>2027 RAM 1500 LARAMIE</title>
@@ -7799,7 +7152,7 @@
     <exterior_color>Diamond Black Crystal Pearl-Coat Exterior Paint</exterior_color>
     <interior_color>Black Interior Color</interior_color>
     <stock_number>27C093</stock_number>
-    <fuel_type>Gasoline/Mild Electric Hybrid</fuel_type>
+    <fuel_type>Gasoline</fuel_type>
     <drivetrain>4x4</drivetrain>
   </listing>
   <listing>
@@ -8100,7 +7453,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/e040402cc5b22231e985a1a66a091b0a.png</url>
+      <url>https://vehicle-images.carscommerce.inc/1aa4-11001568/1C6SRFUP7VN555893/2061fbee043c2e3a01ecab1d7ce741de.jpg</url>
     </image>
     <vehicle_id>1C6SRFUP7VN555893</vehicle_id>
     <title>2027 RAM 1500</title>
@@ -8693,7 +8046,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://media.chromedata.com/MediaGallery/media/MjkzOTU4Xk1lZGlhIEdhbGxlcnk/It38wX8WXQgRpzcaFKnX-4Ulo43aleZXj6hMXteGzEooW4zV5uQvc9C1goBtYWTbFcepKA4oce-6OYjiclddsmSlqVRCY8IBI6rXoFNz5doypW0w-g-rrca5KYjqIAiYuGmrzupQfXtmfrMoOTsek87bYBqhurWg6omLu6tmufw/cc_2026JES042109939_01_640_PXJ.png</url>
+      <url>https://vehicle-images.carscommerce.inc/stock-images/chrome/905a31df0dcc50eed8a01232f3e5af45.png</url>
     </image>
     <vehicle_id>3C4PJMB27TT240056</vehicle_id>
     <title>2026 Jeep Cherokee Limited</title>
@@ -8759,7 +8112,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://vehicle-images.carscommerce.inc/d9dd-11001568/3C63R5DLXVG407077/ee1beacde55959fbb88f1851afdcd381.jpg</url>
+      <url>https://vehicle-images.carscommerce.inc/7030-11001568/3C63R5DLXVG407077/fe8ec1d0a3148e91dcb6263baf8df5c9.jpg</url>
     </image>
     <vehicle_id>3C63R5DLXVG407077</vehicle_id>
     <title>2027 RAM 2500 BIG HORN</title>
@@ -8786,7 +8139,8 @@
     <transmission>AUTOMATIC</transmission>
     <exterior_color>Diamond Black Crystal Pearl-Coat Exterior Paint</exterior_color>
     <interior_color>Black Interior Color</interior_color>
-    <fuel_type>Diesel</fuel_type>
+    <stock_number>27C178</stock_number>
+    <fuel_type>Diesel Fuel</fuel_type>
     <drivetrain>4x4</drivetrain>
   </listing>
   <listing>
@@ -9286,7 +8640,7 @@
   </listing>
   <listing>
     <image>
-      <url>https://media.chromedata.com/MediaGallery/media/MjkzOTU4Xk1lZGlhIEdhbGxlcnk/5ToLsDN5vgjc-zJGNAVTvuAIIfmW6oS-qel8sFQZvPzZ7mCYfqo9g7VP3enpXTULx7lfgP8aKXPyAHS-lkf0bMQHeLyd1qQ9nklycNp_NoOgitLNVX8QLUmC4n-PG2czek2fhncebi_d4ziID3AaBjiO50nyYKasKbPOhZKLXPD8OA-GmtVyeWq4IfJlSlnR/cc_2027RMT112079006_01_640_PXJ.png</url>
+      <url>https://vehicle-images.carscommerce.inc/dd23-11001568/3C6SRFFP1V4512948/20e209abd62918defc53b6c2574087ea.jpg</url>
     </image>
     <vehicle_id>3C6SRFFP1V4512948</vehicle_id>
     <title>2027 RAM 1500 BIG HORN</title>
